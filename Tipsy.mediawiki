@@ -71,7 +71,7 @@ Tipsy can read particle data in ASCII files, the format of which is described in
 
 Tipsy can also read particle data from a binary file.  The format of this file is best determined by looking at the source code for the [ftp://ftp-hpcc.astro.washington.edu/pub/hpcc/tipsy_tools.tar.gz conversion tools].
 
-[http:hpcc.astro.washington.edu/tools/changa ChaNGa] is a publicly available N-body integrator that reads and writes the Tipsy binary format.
+[http://hpcc.astro.washington.edu/tools/changa ChaNGa] is a publicly available N-body integrator that reads and writes the Tipsy binary format.
 
 === Does Tipsy read GADGET 2 format files? ===
 
