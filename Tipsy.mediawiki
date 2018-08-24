@@ -58,6 +58,7 @@ Just type <code>tipsy</code> at the command line.  A new display window is opene
 === Reading ChaNGa Output ===
 
 ChaNGa, by default, writes its output in a machine-independent <it>standard</it> format.  In order for tipsy to read this, one needs to use the <code>loads</code> or <code>loadstandard</code> command, e.g.,
+
 <code>
 <yes, master>openb testpg_ms.000010
 <yes, master>loads 1.0
