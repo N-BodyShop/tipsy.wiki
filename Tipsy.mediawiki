@@ -61,7 +61,13 @@ ChaNGa, by default, writes its output in a machine-independent <it>standard</it>
 
 <code>
 <yes, master>openb testpg_ms.000010
+</code>
+
+<code>
 <yes, master>loads 1.0
+</code>
+
+<code>
 <yes, master>zall
 </code>
 
